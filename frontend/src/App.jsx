@@ -16,7 +16,7 @@ import { Routes,Route } from 'react-router-dom'
 import Crash from './pages/Crash'
 import ErrorBoundary from './components/ErrorBoundary'
 import Register from './pages/Register'
-import AIChatbot from './components/AIChatbot'
+import AIChatbot from './components/AlChatbot'
 
 
 
