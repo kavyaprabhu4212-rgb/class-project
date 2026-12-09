@@ -20,7 +20,6 @@ import AIChatbot from './components/AIChatbot'
 
 
 
-
 const App = () => {
  // let text="name"
   //let age=20
