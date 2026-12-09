@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 const API_URL =
   import.meta.env.VITE_API_URL || "http://localhost:5000/api/ai/ask";
 
-function AichatBot() {
+function AIChatbot() {
   const [messages, setMessages] = useState([
     { role: "assistant", text: "Hello! How can I help you?" },
   ]);
@@ -128,4 +128,4 @@ function AichatBot() {
   );
 }
 
-export default AichatBot; 
+export default AIChatbot;

@@ -16,7 +16,7 @@ import { Routes,Route } from 'react-router-dom'
 import Crash from './pages/Crash'
 import ErrorBoundary from './components/ErrorBoundary'
 import Register from './pages/Register'
-import AichatBot from './components/Aichatbot'
+import AIChatBot from './components/AIChatbot'
 
 
 
@@ -54,7 +54,7 @@ const App = () => {
 
           <Route path="/login" element={<Login/>}/>
            <Route path="/register" element={<Register/>}/>
-           <Route path="/aichatbot" element={<AichatBot/>}/>
+           <Route path="/AIChatbot" element={<AIChatBot/>}/>
 
 
 
