@@ -27,11 +27,11 @@ import { getStudents,
 
 
 
-      // router.post("/register",registerStudent);
+      router.post("/register",registerStudent);
    //     //public route
    //     //router.get("/",getStudents);
    //     //router.post("/",upload.single("file"),validateSchema,addStudent);
-   //     router.post("/login",loginStudent);
+   router.post("/login",loginStudent);
    //    router.get("/profile",authMiddleware,getProfile);
    //     //ADmin only
    //     router.post("/",authMiddleware,roleMiddleware("admin"),addStudent);
