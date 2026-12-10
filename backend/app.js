@@ -12,7 +12,7 @@ const app = express();
 // Allowed frontend URLs
 const allowedOrigins = [
     "http://localhost:5173",
-    "https://class-project-2m11olr8e-kavya-afb1.vercel.app",
+    "https://class-project-f8qd9pu0l-kavya-afb1.vercel.app",
     process.env.CLIENT_URL
 ].filter(Boolean);
 

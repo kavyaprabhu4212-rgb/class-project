@@ -18,7 +18,7 @@ const server = createServer(app);
 const allowedOrigins = [
     "http://localhost:5173",
     process.env.CLIENT_URL,
-    "https://class-project-2h2b-i9c9491so-kavya-afb1.vercel.app"
+    "https://class-project-f8qd9pu0l-kavya-afb1.vercel.app"
 ].filter(Boolean);
 
 // Attach Socket.IO
