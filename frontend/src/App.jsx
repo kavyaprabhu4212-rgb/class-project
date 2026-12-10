@@ -53,7 +53,7 @@ const App = () => {
 
           <Route path="/login" element={<Login/>}/>
            <Route path="/register" element={<Register/>}/>
-           <Route path="/aiChatbot" element={<AIChatbot/>}/>
+        
 
 
 
