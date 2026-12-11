@@ -1,25 +1,28 @@
 import mongoose from "mongoose";
 
-//connect to test database
-export const connectTestDB= async()=>{
-    const mongoURI =process.env.MONGO_URI;
+// Connect to MongoDB test database
+export const connectTestDB = async () => {
 
-    if(!mongoURI)
-    {
-        throw new Error("MONGO_URI is missing");
-    }
-    await mongoose.connect(
-        "mongodb://localhost:27017/sms"
-    );
-    console.log("Test database connected");
-};
-//clear test data
-export const clearTestDB=async()=>{
-    await mongoose.connection.dropDatabase();
+  const mongoURI = process.env.MONGO_URI;
+
+  if (!mongoURI) {
+    throw new Error("MONGO_URI is missing");
+  }
+
+  await mongoose.connect(mongoURI, {
+    serverSelectionTimeoutMS: 10000
+  });
+
+  console.log("Test database connected");
 };
 
-//Disconnect after testing
-export const closeTestDB=async()=>{
-    await mongoose.disconnect();
-    console.log("Test database disconnected");
+// Clear test data before each test
+export const clearTestDB = async () => {
+  await mongoose.connection.dropDatabase();
+};
+
+// Disconnect after all tests
+export const closeTestDB = async () => {
+  await mongoose.disconnect();
+  console.log("Test database disconnected");
 };
